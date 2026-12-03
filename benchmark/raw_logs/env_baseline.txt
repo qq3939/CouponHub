@@ -1,0 +1,34 @@
+=== HARDWARE & OS ===
+Timestamp: 2026-11-20 18:50:08 +08:00
+OS: Microsoft Windows 11 家庭版 中文版 10.0.26200
+CPU: Intel(R) Core(TM) Ultra 5 125H (Cores: 14, Logical: 18)
+RAM: 15.47 GB
+=== JDK 17 ===
+java.exe : openjdk version "17.0.18" 2026-01-20 LTS
+At line:10 char:10
++ $out += (& "C:\Program Files\Amazon Corretto\jdk17.0.18_9\bin\java.ex ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (openjdk version "17.0.18" 2026-01-20 LTS:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+OpenJDK Runtime Environment Corretto-17.0.18.9.1 (build 17.0.18+9-LTS)
+OpenJDK 64-Bit Server VM Corretto-17.0.18.9.1 (build 17.0.18+9-LTS, mixed mode, sharing)
+=== MAVEN ===
+Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)
+Maven home: <USER_HOME>\tools\apache-maven-3.9.11
+Java version: 17.0.18, vendor: Amazon.com Inc., runtime: C:\Program Files\Amazon Corretto\jdk17.0.18_9
+Default locale: zh_CN, platform encoding: GBK
+OS name: "windows 11", version: "10.0", arch: "amd64", family: "windows"
+=== PYTHON ===
+Python 3.13.9
+=== MIDDLEWARE VERSIONS ===
+MySQL: 8.4.13
+Redis: redis_version:7.4.11
+RocketMQ: #Cluster Name           #Broker Name            #BID  #Addr                  #Version              #InTPS(LOAD)                   #OutTPS(LOAD)  #Timer(Progress)        #PCWait(ms)  #Hour         #SPACE    #ACTIVATED
+DefaultCluster          broker-a                0     127.0.0.1:10911        V5_3_2                 0.00(0,0ms)               0.00(0,0ms|0,0ms)  0-0(0.0w, 0.0, 0.0)               0  498658.84     0.0300          true
+=== DOCKER CONTAINERS & MEMORY ===
+NAME                          MEM USAGE / LIMIT     MEM %
+onecoupon-bench-mysql         487.3MiB / 7.489GiB   6.35%
+onecoupon-bench-redis         12.52MiB / 7.489GiB   0.16%
+onecoupon-bench-rmq-namesrv   280.4MiB / 512MiB     54.77%
+onecoupon-bench-rmq-broker    761.9MiB / 1GiB       74.40%

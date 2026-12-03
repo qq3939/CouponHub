@@ -1,0 +1,71 @@
+services:
+  onecoupon-mysql:
+    image: mysql:8.4
+    container_name: onecoupon-bench-mysql
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:3307:3306"
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+      TZ: Asia/Shanghai
+    command:
+      - --character-set-server=utf8mb4
+      - --collation-server=utf8mb4_unicode_ci
+      - --max-connections=500
+      - --innodb-buffer-pool-size=256M
+    volumes:
+      - ./config/init-onecoupon.sql:/docker-entrypoint-initdb.d/01-onecoupon.sql:ro
+      - onecoupon_bench_mysql_data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD-SHELL", "mysqladmin ping -h 127.0.0.1 -uroot -proot --silent && mysql -h 127.0.0.1 -uroot -proot -e 'USE one_coupon_1; SHOW TABLES LIKE \"t_user_coupon_31\";' | grep -q t_user_coupon_31"]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+      start_period: 15s
+
+  onecoupon-redis:
+    image: redis:7.4
+    container_name: onecoupon-bench-redis
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:6379:6379"
+    command: ["redis-server", "--requirepass", "123456", "--maxmemory", "512mb", "--appendonly", "no"]
+    healthcheck:
+      test: ["CMD", "redis-cli", "-a", "123456", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  onecoupon-rmq-namesrv:
+    image: apache/rocketmq:5.3.2
+    container_name: onecoupon-bench-rmq-namesrv
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:9876:9876"
+    environment:
+      HEAP_OPTS: "-Xms192m -Xmx192m -Xmn96m"
+      TZ: Asia/Shanghai
+    command: sh mqnamesrv
+    mem_limit: 384m
+
+  onecoupon-rmq-broker:
+    image: apache/rocketmq:5.3.2
+    container_name: onecoupon-bench-rmq-broker
+    restart: unless-stopped
+    depends_on:
+      - onecoupon-rmq-namesrv
+    ports:
+      - "127.0.0.1:10911:10911"
+      - "127.0.0.1:10909:10909"
+      - "127.0.0.1:10912:10912"
+    environment:
+      NAMESRV_ADDR: "onecoupon-rmq-namesrv:9876"
+      HEAP_OPTS: "-Xms384m -Xmx384m -Xmn192m -XX:MaxDirectMemorySize=192m"
+      TZ: Asia/Shanghai
+    volumes:
+      - ./config/broker.conf:/home/rocketmq/rocketmq-5.3.2/conf/broker.conf:ro
+    command: sh mqbroker -n onecoupon-rmq-namesrv:9876 -c /home/rocketmq/rocketmq-5.3.2/conf/broker.conf
+    mem_limit: 768m
+
+volumes:
+  onecoupon_bench_mysql_data:

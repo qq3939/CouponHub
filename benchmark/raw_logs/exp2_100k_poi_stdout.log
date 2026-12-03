@@ -1,0 +1,57 @@
+=== EXCEL BENCHMARK START ===
+PID=7364
+MODE=poi
+FILE=<PROJECT_ROOT>\benchmark\data\coupon_task_100k.xlsx
+FILE_SIZE_MB=1.94
+MAX_HEAP_MB=512.00
+SAMPLE elapsed_ms=49 heap_used_mb=6.00 heap_committed_mb=256.00
+SAMPLE elapsed_ms=149 heap_used_mb=12.00 heap_committed_mb=256.00
+SAMPLE elapsed_ms=257 heap_used_mb=19.00 heap_committed_mb=256.00
+SAMPLE elapsed_ms=351 heap_used_mb=15.96 heap_committed_mb=256.00
+SAMPLE elapsed_ms=462 heap_used_mb=19.96 heap_committed_mb=256.00
+SAMPLE elapsed_ms=555 heap_used_mb=21.96 heap_committed_mb=256.00
+SAMPLE elapsed_ms=662 heap_used_mb=26.96 heap_committed_mb=256.00
+SAMPLE elapsed_ms=756 heap_used_mb=89.96 heap_committed_mb=256.00
+20:01:15.801 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -- Parsing relationship: /xl/_rels/workbook.xml.rels
+20:01:15.806 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -- Parsing relationship: /_rels/.rels
+SAMPLE elapsed_ms=850 heap_used_mb=44.92 heap_committed_mb=256.00
+SAMPLE elapsed_ms=957 heap_used_mb=49.92 heap_committed_mb=256.00
+SAMPLE elapsed_ms=1052 heap_used_mb=53.92 heap_committed_mb=256.00
+SAMPLE elapsed_ms=1161 heap_used_mb=70.33 heap_committed_mb=256.00
+SAMPLE elapsed_ms=1255 heap_used_mb=77.33 heap_committed_mb=256.00
+SAMPLE elapsed_ms=1349 heap_used_mb=86.33 heap_committed_mb=256.00
+SAMPLE elapsed_ms=1458 heap_used_mb=116.33 heap_committed_mb=256.00
+SAMPLE elapsed_ms=1551 heap_used_mb=169.33 heap_committed_mb=256.00
+SAMPLE elapsed_ms=1680 heap_used_mb=159.50 heap_committed_mb=261.00
+SAMPLE elapsed_ms=1754 heap_used_mb=186.50 heap_committed_mb=289.00
+SAMPLE elapsed_ms=1864 heap_used_mb=227.00 heap_committed_mb=380.00
+SAMPLE elapsed_ms=1955 heap_used_mb=265.29 heap_committed_mb=380.00
+SAMPLE elapsed_ms=2063 heap_used_mb=272.29 heap_committed_mb=380.00
+SAMPLE elapsed_ms=2158 heap_used_mb=267.00 heap_committed_mb=447.00
+SAMPLE elapsed_ms=2249 heap_used_mb=281.00 heap_committed_mb=447.00
+SAMPLE elapsed_ms=2357 heap_used_mb=303.00 heap_committed_mb=447.00
+SAMPLE elapsed_ms=2457 heap_used_mb=281.94 heap_committed_mb=447.00
+SAMPLE elapsed_ms=2557 heap_used_mb=304.94 heap_committed_mb=447.00
+SAMPLE elapsed_ms=2654 heap_used_mb=297.18 heap_committed_mb=447.00
+SAMPLE elapsed_ms=2760 heap_used_mb=335.18 heap_committed_mb=512.00
+SAMPLE elapsed_ms=2853 heap_used_mb=357.57 heap_committed_mb=512.00
+SAMPLE elapsed_ms=2971 heap_used_mb=332.00 heap_committed_mb=512.00
+SAMPLE elapsed_ms=3055 heap_used_mb=336.00 heap_committed_mb=512.00
+SAMPLE elapsed_ms=3149 heap_used_mb=348.00 heap_committed_mb=512.00
+SAMPLE elapsed_ms=3258 heap_used_mb=369.00 heap_committed_mb=512.00
+SAMPLE elapsed_ms=3352 heap_used_mb=366.00 heap_committed_mb=512.00
+SAMPLE elapsed_ms=3463 heap_used_mb=387.26 heap_committed_mb=512.00
+POI_LIST_SIZE=100000
+=== EXCEL BENCHMARK SUMMARY ===
+MODE=poi
+PARSED_ROWS=100000
+CHECKSUM=1900000
+ELAPSED_MS=3498
+OOM_TRIGGERED=false
+ERROR=NONE
+SAMPLED_PEAK_HEAP_MB=405.26
+POOL_PEAK_SUM_MB=531.26
+POOL_PEAKS=G1 Eden Space=134.00MB; G1 Old Gen=380.26MB; G1 Survivor Space=17.00MB
+GC_COUNT_TOTAL=21
+GC_TIME_MS_TOTAL=265
+GC_DETAILS=G1 Young Generation(count=21,time_ms=265); G1 Old Generation(count=0,time_ms=0)

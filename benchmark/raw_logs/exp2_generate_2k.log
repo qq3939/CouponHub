@@ -1,0 +1,34 @@
+19:48:51.969 [main] DEBUG com.alibaba.excel.context.WriteContextImpl -- Begin to Initialization 'WriteContextImpl'
+19:48:52.003 [main] DEBUG com.alibaba.excel.metadata.property.ExcelHeadProperty -- The initialization sheet/table 'ExcelHeadProperty' is complete , head kind is CLASS
+19:48:52.050 [main] DEBUG com.alibaba.excel.context.WriteContextImpl -- CurrentConfiguration is writeWorkbookHolder
+19:48:52.559 [main] DEBUG com.alibaba.excel.context.WriteContextImpl -- Initialization 'WriteContextImpl' complete
+19:48:52.600 [main] DEBUG com.alibaba.excel.metadata.property.ExcelHeadProperty -- The initialization sheet/table 'ExcelHeadProperty' is complete , head kind is CLASS
+19:48:52.601 [main] DEBUG com.alibaba.excel.context.WriteContextImpl -- CurrentConfiguration is writeSheetHolder
+19:48:52.602 [main] DEBUG com.alibaba.excel.context.WriteContextImpl -- Can not find sheet:null ,now create it
+19:48:52.770 [main] INFO com.alibaba.excel.write.metadata.holder.WriteWorkbookHolder -- create new style:com.alibaba.excel.write.metadata.style.WriteCellStyle@f99d7047,null
+19:48:52.786 [main] INFO com.alibaba.excel.util.StyleUtil -- create new font:com.alibaba.excel.write.metadata.style.WriteFont@e747bd82,null
+19:48:52.835 [main] INFO com.alibaba.excel.write.metadata.holder.WriteWorkbookHolder -- create new style:com.alibaba.excel.write.metadata.style.WriteCellStyle@c5cdd045,null
+19:48:52.836 [main] INFO com.alibaba.excel.util.StyleUtil -- create new font:com.alibaba.excel.write.metadata.style.WriteFont@96caf36,null
+19:48:53.028 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage -- Save core properties part
+19:48:53.029 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage -- Save content types part
+19:48:53.293 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage -- Save package relationships
+19:48:53.316 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage -- Save part 'docProps/app.xml'
+19:48:53.338 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage -- Save part 'docProps/core.xml'
+19:48:53.399 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage -- Save part 'xl/sharedStrings.xml'
+19:48:53.401 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage -- Save part 'xl/styles.xml'
+19:48:53.410 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage -- Save part 'xl/workbook.xml'
+19:48:53.418 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage -- Save part 'xl/worksheets/sheet1.xml'
+19:48:53.482 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage -- Save content types part
+19:48:53.484 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage -- Save package relationships
+19:48:53.489 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage -- Save part 'docProps/app.xml'
+19:48:53.489 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage -- Save part 'docProps/core.xml'
+19:48:53.495 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage -- Save part 'xl/sharedStrings.xml'
+19:48:53.496 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage -- Save part 'xl/styles.xml'
+19:48:53.498 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage -- Save part 'xl/workbook.xml'
+19:48:53.502 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage -- Save part 'xl/worksheets/sheet1.xml'
+19:48:53.508 [main] DEBUG com.alibaba.excel.context.WriteContextImpl -- Finished write.
+GENERATED_FILE=<PROJECT_ROOT>\benchmark\data\coupon_task_2k.xlsx
+ROWS=2000
+SIZE_BYTES=44736
+SIZE_MB=0.04
+ELAPSED_MS=2142

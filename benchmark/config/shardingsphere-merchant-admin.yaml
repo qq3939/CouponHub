@@ -1,0 +1,63 @@
+dataSources:
+  ds_0:
+    dataSourceClassName: com.zaxxer.hikari.HikariDataSource
+    driverClassName: com.mysql.cj.jdbc.Driver
+    jdbcUrl: jdbc:mysql://127.0.0.1:3307/one_coupon_0?useUnicode=true&characterEncoding=UTF-8&rewriteBatchedStatements=true&allowMultiQueries=true&serverTimezone=Asia/Shanghai
+    username: root
+    password: root
+  ds_1:
+    dataSourceClassName: com.zaxxer.hikari.HikariDataSource
+    driverClassName: com.mysql.cj.jdbc.Driver
+    jdbcUrl: jdbc:mysql://127.0.0.1:3307/one_coupon_1?useUnicode=true&characterEncoding=UTF-8&rewriteBatchedStatements=true&allowMultiQueries=true&serverTimezone=Asia/Shanghai
+    username: root
+    password: root
+
+rules:
+  - !SHARDING
+    tables:
+      t_coupon_template:
+        actualDataNodes: ds_${0..1}.t_coupon_template_${0..15}
+        databaseStrategy:
+          standard:
+            shardingColumn: shop_number
+            shardingAlgorithmName: coupon_template_database_mod
+        tableStrategy:
+          standard:
+            shardingColumn: shop_number
+            shardingAlgorithmName: coupon_template_table_mod
+      t_coupon_template_log:
+        actualDataNodes: ds_${0..1}.t_coupon_template_log_${0..15}
+        databaseStrategy:
+          standard:
+            shardingColumn: shop_number
+            shardingAlgorithmName: coupon_template_log_database_mod
+        tableStrategy:
+          standard:
+            shardingColumn: shop_number
+            shardingAlgorithmName: coupon_template_log_table_mod
+    shardingAlgorithms:
+      coupon_template_database_mod:
+        type: CLASS_BASED
+        props:
+          algorithmClassName: com.nageoffer.onecoupon.merchant.admin.dao.sharding.DBHashModShardingAlgorithm
+          sharding-count: 16
+          strategy: standard
+      coupon_template_table_mod:
+        type: CLASS_BASED
+        props:
+          algorithmClassName: com.nageoffer.onecoupon.merchant.admin.dao.sharding.TableHashModShardingAlgorithm
+          strategy: standard
+      coupon_template_log_database_mod:
+        type: CLASS_BASED
+        props:
+          algorithmClassName: com.nageoffer.onecoupon.merchant.admin.dao.sharding.DBHashModShardingAlgorithm
+          sharding-count: 16
+          strategy: standard
+      coupon_template_log_table_mod:
+        type: CLASS_BASED
+        props:
+          algorithmClassName: com.nageoffer.onecoupon.merchant.admin.dao.sharding.TableHashModShardingAlgorithm
+          strategy: standard
+
+props:
+  sql-show: false

@@ -1,0 +1,43 @@
+dataSources:
+  ds_0:
+    dataSourceClassName: com.zaxxer.hikari.HikariDataSource
+    driverClassName: com.mysql.cj.jdbc.Driver
+    jdbcUrl: jdbc:mysql://127.0.0.1:3307/one_coupon_0?useUnicode=true&characterEncoding=UTF-8&rewriteBatchedStatements=true&allowMultiQueries=true&serverTimezone=Asia/Shanghai
+    username: root
+    password: root
+  ds_1:
+    dataSourceClassName: com.zaxxer.hikari.HikariDataSource
+    driverClassName: com.mysql.cj.jdbc.Driver
+    jdbcUrl: jdbc:mysql://127.0.0.1:3307/one_coupon_1?useUnicode=true&characterEncoding=UTF-8&rewriteBatchedStatements=true&allowMultiQueries=true&serverTimezone=Asia/Shanghai
+    username: root
+    password: root
+
+rules:
+  - !SHARDING
+    tables:
+      t_coupon_settlement:
+        actualDataNodes: ds_${0..1}.t_coupon_settlement_${0..7}
+        databaseStrategy:
+          standard:
+            shardingColumn: user_id
+            shardingAlgorithmName: coupon_settlement_database_mod
+        tableStrategy:
+          standard:
+            shardingColumn: user_id
+            shardingAlgorithmName: coupon_settlement_table_mod
+
+    shardingAlgorithms:
+      coupon_settlement_database_mod:
+        type: CLASS_BASED
+        props:
+          algorithmClassName: com.nageoffer.onecoupon.settlement.dao.sharding.DBHashModShardingAlgorithm
+          sharding-count: 16
+          strategy: standard
+      coupon_settlement_table_mod:
+        type: CLASS_BASED
+        props:
+          algorithmClassName: com.nageoffer.onecoupon.settlement.dao.sharding.TableHashModShardingAlgorithm
+          strategy: standard
+
+props:
+  sql-show: false

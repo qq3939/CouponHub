@@ -1,0 +1,85 @@
+2026-11-20T20:03:53.622+08:00  WARN 26912 --- [           main] c.a.nacos.client.logging.NacosLogging    : Load Logback Configuration of Nacos fail, message: Could not initialize Logback Nacos logging from classpath:nacos-logback.xml
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.0.7)
+
+2026-11-20T20:03:53.771+08:00  WARN 26912 --- [           main] c.a.nacos.client.logging.NacosLogging    : Load Logback Configuration of Nacos fail, message: Could not initialize Logback Nacos logging from classpath:nacos-logback.xml
+2026-11-20T20:03:53.798+08:00  INFO 26912 --- [           main] c.n.o.d.DistributionApplication          : Starting DistributionApplication using Java 17.0.18 with PID 26912 (<PROJECT_ROOT>\distribution\target\classes started by dev in <PROJECT_ROOT>)
+2026-11-20T20:03:53.806+08:00  INFO 26912 --- [           main] c.n.o.d.DistributionApplication          : No active profile set, falling back to 1 default profile: "default"
+2026-11-20T20:03:55.735+08:00  INFO 26912 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2026-11-20T20:03:55.738+08:00  INFO 26912 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-11-20T20:03:55.787+08:00  INFO 26912 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 32 ms. Found 0 Redis repository interfaces.
+2026-11-20T20:03:56.177+08:00  INFO 26912 --- [           main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=55604331-f298-334e-832a-8f1f4cbee004
+2026-11-20T20:03:57.065+08:00  INFO 26912 --- [           main] trationDelegate$BeanPostProcessorChecker : Bean 'org.apache.rocketmq.spring.autoconfigure.ListenerContainerConfiguration' of type [org.apache.rocketmq.spring.autoconfigure.ListenerContainerConfiguration$$SpringCGLIB$$0] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2026-11-20T20:03:57.069+08:00  INFO 26912 --- [           main] trationDelegate$BeanPostProcessorChecker : Bean 'org.apache.rocketmq.spring.autoconfigure.MessageConverterConfiguration' of type [org.apache.rocketmq.spring.autoconfigure.MessageConverterConfiguration$$SpringCGLIB$$0] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2026-11-20T20:03:57.127+08:00  INFO 26912 --- [           main] trationDelegate$BeanPostProcessorChecker : Bean 'createRocketMQMessageConverter' of type [org.apache.rocketmq.spring.support.RocketMQMessageConverter] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2026-11-20T20:03:57.136+08:00  INFO 26912 --- [           main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.commons.config.CommonsConfigAutoConfiguration' of type [org.springframework.cloud.commons.config.CommonsConfigAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2026-11-20T20:03:57.139+08:00  INFO 26912 --- [           main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.client.loadbalancer.LoadBalancerDefaultMappingsProviderAutoConfiguration' of type [org.springframework.cloud.client.loadbalancer.LoadBalancerDefaultMappingsProviderAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2026-11-20T20:03:57.140+08:00  INFO 26912 --- [           main] trationDelegate$BeanPostProcessorChecker : Bean 'loadBalancerClientsDefaultsMappingsProvider' of type [org.springframework.cloud.client.loadbalancer.LoadBalancerDefaultMappingsProviderAutoConfiguration$$Lambda$614/0x0000019f254e2788] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2026-11-20T20:03:57.144+08:00  INFO 26912 --- [           main] trationDelegate$BeanPostProcessorChecker : Bean 'defaultsBindHandlerAdvisor' of type [org.springframework.cloud.commons.config.DefaultsBindHandlerAdvisor] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2026-11-20T20:03:57.162+08:00  INFO 26912 --- [           main] trationDelegate$BeanPostProcessorChecker : Bean 'rocketmq-org.apache.rocketmq.spring.autoconfigure.RocketMQProperties' of type [org.apache.rocketmq.spring.autoconfigure.RocketMQProperties] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2026-11-20T20:03:57.171+08:00  INFO 26912 --- [           main] trationDelegate$BeanPostProcessorChecker : Bean 'rocketMQMessageListenerContainerRegistrar' of type [org.apache.rocketmq.spring.support.RocketMQMessageListenerContainerRegistrar] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2026-11-20T20:03:57.936+08:00  INFO 26912 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 10040 (http)
+2026-11-20T20:03:57.950+08:00  INFO 26912 --- [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-11-20T20:03:57.950+08:00  INFO 26912 --- [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.8]
+2026-11-20T20:03:58.175+08:00  INFO 26912 --- [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-11-20T20:03:58.177+08:00  INFO 26912 --- [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 3983 ms
+ _ _   |_  _ _|_. ___ _ |    _ 
+| | |\/|_)(_| | |_\  |_)||_|_\ 
+     /               |         
+                        3.5.7 
+2026-11-20T20:04:00.072+08:00  INFO 26912 --- [           main] org.redisson.Version                     : Redisson 3.27.2
+2026-11-20T20:04:00.253+08:00  WARN 26912 --- [           main] .r.c.SequentialDnsAddressResolverFactory : DNS TCP fallback on UDP query timeout disabled. Upgrade Netty to 4.1.105 or higher.
+2026-11-20T20:04:00.448+08:00  INFO 26912 --- [isson-netty-1-4] o.redisson.connection.ConnectionsHolder  : 1 connections initialized for 127.0.0.1/127.0.0.1:6379
+2026-11-20T20:04:00.613+08:00  INFO 26912 --- [sson-netty-1-19] o.redisson.connection.ConnectionsHolder  : 24 connections initialized for 127.0.0.1/127.0.0.1:6379
+2026-11-20T20:04:02.426+08:00  INFO 26912 --- [           main] a.r.s.s.DefaultRocketMQListenerContainer : running container: DefaultRocketMQListenerContainer{consumerGroup='one-coupon_distribution-service_coupon-execute-distribution_cg', namespace='', nameServer='127.0.0.1:9876', topic='one-coupon_distribution-service_coupon-execute-distribution_topic', consumeMode=CONCURRENTLY, selectorType=TAG, selectorExpression='*', messageModel=CLUSTERING', tlsEnable=false, instanceName=DEFAULT}
+2026-11-20T20:04:02.427+08:00  INFO 26912 --- [           main] ocketMQMessageListenerContainerRegistrar : Register the listener to container, listenerBeanName:couponExecuteDistributionConsumer, containerBeanName:org.apache.rocketmq.spring.support.DefaultRocketMQListenerContainer_1
+2026-11-20T20:04:03.427+08:00  INFO 26912 --- [           main] a.r.s.s.DefaultRocketMQListenerContainer : running container: DefaultRocketMQListenerContainer{consumerGroup='one-coupon_distribution-service_coupon-execute-send-message_cg', namespace='', nameServer='127.0.0.1:9876', topic='one-coupon_distribution-service_coupon-execute-distribution_topic', consumeMode=CONCURRENTLY, selectorType=TAG, selectorExpression='*', messageModel=CLUSTERING', tlsEnable=false, instanceName=DEFAULT}
+2026-11-20T20:04:03.428+08:00  INFO 26912 --- [           main] ocketMQMessageListenerContainerRegistrar : Register the listener to container, listenerBeanName:couponExecuteSendMessageConsumer, containerBeanName:org.apache.rocketmq.spring.support.DefaultRocketMQListenerContainer_2
+2026-11-20T20:04:03.947+08:00  INFO 26912 --- [           main] o.a.r.s.a.RocketMQAutoConfiguration      : a producer (oneCoupon_distribution-service_common-message-execute_pg) init on namesrv 127.0.0.1:9876
+2026-11-20T20:04:06.270+08:00  INFO 26912 --- [           main] a.r.s.s.DefaultRocketMQListenerContainer : running container: DefaultRocketMQListenerContainer{consumerGroup='one-coupon_distribution-service_coupon-task-execute_cg', namespace='', nameServer='127.0.0.1:9876', topic='one-coupon_distribution-service_coupon-task-execute_topic', consumeMode=CONCURRENTLY, selectorType=TAG, selectorExpression='*', messageModel=CLUSTERING', tlsEnable=false, instanceName=DEFAULT}
+2026-11-20T20:04:06.273+08:00  INFO 26912 --- [           main] ocketMQMessageListenerContainerRegistrar : Register the listener to container, listenerBeanName:couponTaskExecuteConsumer, containerBeanName:org.apache.rocketmq.spring.support.DefaultRocketMQListenerContainer_3
+2026-11-20T20:04:07.747+08:00  INFO 26912 --- [           main] org.quartz.impl.StdSchedulerFactory      : Using default implementation for ThreadExecutor
+2026-11-20T20:04:07.767+08:00  INFO 26912 --- [           main] org.quartz.core.SchedulerSignalerImpl    : Initialized Scheduler Signaller of type: class org.quartz.core.SchedulerSignalerImpl
+2026-11-20T20:04:07.768+08:00  INFO 26912 --- [           main] org.quartz.core.QuartzScheduler          : Quartz Scheduler v.2.3.2 created.
+2026-11-20T20:04:07.770+08:00  INFO 26912 --- [           main] org.quartz.simpl.RAMJobStore             : RAMJobStore initialized.
+2026-11-20T20:04:07.772+08:00  INFO 26912 --- [           main] org.quartz.core.QuartzScheduler          : Scheduler meta-data: Quartz Scheduler (v2.3.2) 'quartzScheduler' with instanceId 'NON_CLUSTERED'
+  Scheduler class: 'org.quartz.core.QuartzScheduler' - running locally.
+  NOT STARTED.
+  Currently in standby mode.
+  Number of jobs executed: 0
+  Using thread pool 'org.quartz.simpl.SimpleThreadPool' - with 10 threads.
+  Using job-store 'org.quartz.simpl.RAMJobStore' - which does not support persistence. and is not clustered.
+
+2026-11-20T20:04:07.773+08:00  INFO 26912 --- [           main] org.quartz.impl.StdSchedulerFactory      : Quartz scheduler 'quartzScheduler' initialized from an externally provided properties instance.
+2026-11-20T20:04:07.773+08:00  INFO 26912 --- [           main] org.quartz.impl.StdSchedulerFactory      : Quartz scheduler version: 2.3.2
+2026-11-20T20:04:07.773+08:00  INFO 26912 --- [           main] org.quartz.core.QuartzScheduler          : JobFactory set to: org.springframework.scheduling.quartz.SpringBeanJobFactory@194a653d
+2026-11-20T20:04:08.190+08:00  INFO 26912 --- [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint(s) beneath base path '/actuator'
+2026-11-20T20:04:08.418+08:00  INFO 26912 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 10040 (http) with context path ''
+2026-11-20T20:04:08.603+08:00  INFO 26912 --- [           main] o.s.s.quartz.SchedulerFactoryBean        : Starting Quartz Scheduler now
+2026-11-20T20:04:08.604+08:00  INFO 26912 --- [           main] org.quartz.core.QuartzScheduler          : Scheduler quartzScheduler_$_NON_CLUSTERED started.
+2026-11-20T20:04:08.619+08:00  INFO 26912 --- [           main] c.n.o.d.DistributionApplication          : Started DistributionApplication in 15.746 seconds (process running for 16.603)
+2026-11-20T20:04:16.073+08:00  WARN 26912 --- [sk-execute_cg_1] ocalVariableTableParameterNameDiscoverer : Using deprecated '-debug' fallback for parameter name resolution. Compile the affected code with '-parameters' instead or avoid its introspection: com.nageoffer.onecoupon.distribution.mq.consumer.CouponTaskExecuteConsumer
+2026-11-20T20:04:16.305+08:00  INFO 26912 --- [sk-execute_cg_1] CouponTaskExecuteConsumer                : [消费者] 优惠券推送任务正式执行 - 执行消费逻辑，消息体：{"keys":"2123749260972834818","message":{"couponTaskId":2123749260972834818},"timestamp":1795176255840,"uuid":"613946ce-8e4f-4076-aa65-5e72090230ed"}
+2026-11-20T20:04:16.323+08:00  INFO 26912 --- [sk-execute_cg_1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-11-20T20:04:16.482+08:00  INFO 26912 --- [sk-execute_cg_1] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Starting...
+2026-11-20T20:04:16.698+08:00  INFO 26912 --- [sk-execute_cg_1] com.zaxxer.hikari.pool.HikariPool        : HikariPool-2 - Added connection conn0: url=jdbc:h2:mem:config user=SA
+2026-11-20T20:04:16.705+08:00  INFO 26912 --- [sk-execute_cg_1] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Start completed.
+2026-11-20T20:04:16.862+08:00  INFO 26912 --- [sk-execute_cg_1] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Starting...
+2026-11-20T20:04:17.002+08:00  INFO 26912 --- [sk-execute_cg_1] com.zaxxer.hikari.pool.HikariPool        : HikariPool-3 - Added connection com.mysql.cj.jdbc.ConnectionImpl@ef0ed08
+2026-11-20T20:04:17.003+08:00  INFO 26912 --- [sk-execute_cg_1] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Start completed.
+2026-11-20T20:04:17.003+08:00  INFO 26912 --- [sk-execute_cg_1] com.zaxxer.hikari.HikariDataSource       : HikariPool-4 - Starting...
+2026-11-20T20:04:17.011+08:00  INFO 26912 --- [sk-execute_cg_1] com.zaxxer.hikari.pool.HikariPool        : HikariPool-4 - Added connection com.mysql.cj.jdbc.ConnectionImpl@5f4cd259
+2026-11-20T20:04:17.012+08:00  INFO 26912 --- [sk-execute_cg_1] com.zaxxer.hikari.HikariDataSource       : HikariPool-4 - Start completed.
+2026-11-20T20:04:17.955+08:00  INFO 26912 --- [sk-execute_cg_1] com.zaxxer.hikari.pool.PoolBase          : HikariPool-1 - Driver does not support get/set network timeout for connections. (getNetworkTimeout)
+2026-11-20T20:04:17.961+08:00  INFO 26912 --- [sk-execute_cg_1] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.apache.shardingsphere.driver.jdbc.core.connection.ShardingSphereConnection@5a4d894d
+2026-11-20T20:04:17.964+08:00  INFO 26912 --- [sk-execute_cg_1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-11-20T20:04:25.379+08:00  INFO 26912 --- [stribution_cg_1] CouponExecuteDistributionConsumer        : [消费者] 优惠券任务执行推送@分发到用户账号 - 执行消费逻辑，消息体：{"keys":"2123748783233220609","message":{"couponTaskBatchId":2123748783133388800,"couponTaskId":2123748783233220609,"couponTemplateConsumeRule":"{\"termsOfUse\": 0, \"validityPeriod\": \"24\", \"maximumDiscountAmount\": 10, \"explanationOfUnmetConditions\": \"无门槛立减10元\"}","couponTemplateId":2123748781870071809,"distributionEndFlag":true,"shopNumber":1810714735922956666,"validEndTime":"2026-11-21 20:02:21"},"timestamp":1795176160242,"uuid":"cdaf443c-994f-4133-927b-61df8c9f6351"}
+2026-11-20T20:04:28.815+08:00  INFO 26912 --- [sk-execute_cg_1] CommonSendProduceTemplate                : [生产者] 优惠券发放执行 - 发送结果：SEND_OK，消息ID：0AF032C269206D06D69C662790070000，消息Keys：2123749260972834818
+2026-11-20T20:04:28.821+08:00  INFO 26912 --- [nd-message_cg_1] CouponExecuteDistributionConsumer        : [消费者] 优惠券任务执行推送@发送用户消息通知 - 执行消费逻辑，消息体：{"keys":"2123749260972834818","message":{"couponTaskBatchId":2123749260977860608,"couponTaskId":2123749260972834818,"couponTemplateConsumeRule":"{\"termsOfUse\": 0, \"validityPeriod\": \"24\", \"maximumDiscountAmount\": 10, \"explanationOfUnmetConditions\": \"无门槛立减10元\"}","couponTemplateId":2123749260696010753,"distributionEndFlag":true,"shopNumber":1810714735922956666,"validEndTime":"2026-11-21 20:04:15"},"timestamp":1795176268785,"uuid":"bd9865d9-e398-4f98-8a17-849d68b9eeab"}
+2026-11-20T20:04:28.824+08:00  INFO 26912 --- [stribution_cg_2] CouponExecuteDistributionConsumer        : [消费者] 优惠券任务执行推送@分发到用户账号 - 执行消费逻辑，消息体：{"keys":"2123749260972834818","message":{"couponTaskBatchId":2123749260977860608,"couponTaskId":2123749260972834818,"couponTemplateConsumeRule":"{\"termsOfUse\": 0, \"validityPeriod\": \"24\", \"maximumDiscountAmount\": 10, \"explanationOfUnmetConditions\": \"无门槛立减10元\"}","couponTemplateId":2123749260696010753,"distributionEndFlag":true,"shopNumber":1810714735922956666,"validEndTime":"2026-11-21 20:04:15"},"timestamp":1795176268785,"uuid":"bd9865d9-e398-4f98-8a17-849d68b9eeab"}

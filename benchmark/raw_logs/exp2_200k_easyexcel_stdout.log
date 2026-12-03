@@ -1,0 +1,47 @@
+=== EXCEL BENCHMARK START ===
+PID=37604
+MODE=easyexcel
+FILE=<PROJECT_ROOT>\benchmark\data\coupon_task_200k.xlsx
+FILE_SIZE_MB=3.88
+MAX_HEAP_MB=512.00
+SAMPLE elapsed_ms=58 heap_used_mb=6.00 heap_committed_mb=256.00
+SAMPLE elapsed_ms=156 heap_used_mb=12.00 heap_committed_mb=256.00
+SAMPLE elapsed_ms=267 heap_used_mb=20.00 heap_committed_mb=256.00
+SAMPLE elapsed_ms=363 heap_used_mb=17.40 heap_committed_mb=256.00
+SAMPLE elapsed_ms=457 heap_used_mb=20.40 heap_committed_mb=256.00
+20:02:16.920 [main] DEBUG com.alibaba.excel.metadata.property.ExcelHeadProperty -- The initialization sheet/table 'ExcelHeadProperty' is complete , head kind is CLASS
+SAMPLE elapsed_ms=566 heap_used_mb=23.40 heap_committed_mb=256.00
+20:02:16.946 [main] DEBUG com.alibaba.excel.context.AnalysisContextImpl -- Initialization 'AnalysisContextImpl' complete
+SAMPLE elapsed_ms=659 heap_used_mb=26.40 heap_committed_mb=256.00
+SAMPLE elapsed_ms=768 heap_used_mb=20.50 heap_committed_mb=256.00
+20:02:17.196 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -- Parsing relationship: /xl/_rels/workbook.xml.rels
+20:02:17.201 [main] DEBUG com.alibaba.excel.cache.selector.SimpleReadCacheSelector -- Use map cache.size:138
+SAMPLE elapsed_ms=862 heap_used_mb=25.50 heap_committed_mb=256.00
+20:02:17.267 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection -- Parsing relationship: /_rels/.rels
+SAMPLE elapsed_ms=970 heap_used_mb=34.50 heap_committed_mb=256.00
+SAMPLE elapsed_ms=1063 heap_used_mb=49.84 heap_committed_mb=256.00
+20:02:17.466 [main] DEBUG com.alibaba.excel.util.SheetUtils -- The first is read by default.
+20:02:17.467 [main] DEBUG com.alibaba.excel.metadata.property.ExcelHeadProperty -- The initialization sheet/table 'ExcelHeadProperty' is complete , head kind is CLASS
+20:02:17.467 [main] DEBUG com.alibaba.excel.context.AnalysisContextImpl -- Began to read：com.alibaba.excel.read.metadata.holder.xlsx.XlsxReadSheetHolder@79d0294
+SAMPLE elapsed_ms=1156 heap_used_mb=56.84 heap_committed_mb=256.00
+SAMPLE elapsed_ms=1265 heap_used_mb=62.84 heap_committed_mb=256.00
+SAMPLE elapsed_ms=1359 heap_used_mb=83.84 heap_committed_mb=256.00
+SAMPLE elapsed_ms=1468 heap_used_mb=40.17 heap_committed_mb=256.00
+SAMPLE elapsed_ms=1562 heap_used_mb=79.17 heap_committed_mb=256.00
+SAMPLE elapsed_ms=1670 heap_used_mb=134.17 heap_committed_mb=256.00
+SAMPLE elapsed_ms=1764 heap_used_mb=44.12 heap_committed_mb=256.00
+SAMPLE elapsed_ms=1858 heap_used_mb=129.12 heap_committed_mb=256.00
+SAMPLE elapsed_ms=1966 heap_used_mb=78.14 heap_committed_mb=256.00
+=== EXCEL BENCHMARK SUMMARY ===
+MODE=easyexcel
+PARSED_ROWS=200000
+CHECKSUM=3800000
+ELAPSED_MS=2000
+OOM_TRIGGERED=false
+ERROR=NONE
+SAMPLED_PEAK_HEAP_MB=134.17
+POOL_PEAK_SUM_MB=172.41
+POOL_PEAKS=G1 Eden Space=150.00MB; G1 Old Gen=19.41MB; G1 Survivor Space=3.00MB
+GC_COUNT_TOTAL=6
+GC_TIME_MS_TOTAL=18
+GC_DETAILS=G1 Young Generation(count=6,time_ms=18); G1 Old Generation(count=0,time_ms=0)

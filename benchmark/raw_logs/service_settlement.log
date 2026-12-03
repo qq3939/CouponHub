@@ -1,0 +1,51 @@
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.0.7)
+
+2026-11-20T19:53:24.233+08:00  INFO 21720 --- [           main] c.n.o.s.b.BenchmarkSettlementLauncher    : Starting BenchmarkSettlementLauncher using Java 17.0.18 with PID 21720 (<PROJECT_ROOT>\benchmark\harness\classes\settlement started by dev in <PROJECT_ROOT>)
+2026-11-20T19:53:24.238+08:00  INFO 21720 --- [           main] c.n.o.s.b.BenchmarkSettlementLauncher    : No active profile set, falling back to 1 default profile: "default"
+2026-11-20T19:53:25.987+08:00  INFO 21720 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2026-11-20T19:53:25.991+08:00  INFO 21720 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-11-20T19:53:26.041+08:00  INFO 21720 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 30 ms. Found 0 Redis repository interfaces.
+2026-11-20T19:53:27.523+08:00  INFO 21720 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 10030 (http)
+2026-11-20T19:53:27.538+08:00  INFO 21720 --- [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-11-20T19:53:27.538+08:00  INFO 21720 --- [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.8]
+2026-11-20T19:53:27.764+08:00  INFO 21720 --- [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-11-20T19:53:27.766+08:00  INFO 21720 --- [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 3036 ms
+2026-11-20T19:53:28.237+08:00  INFO 21720 --- [           main] org.redisson.Version                     : Redisson 3.27.2
+2026-11-20T19:53:28.432+08:00  WARN 21720 --- [           main] .r.c.SequentialDnsAddressResolverFactory : DNS TCP fallback on UDP query timeout disabled. Upgrade Netty to 4.1.105 or higher.
+2026-11-20T19:53:28.780+08:00  INFO 21720 --- [isson-netty-1-4] o.redisson.connection.ConnectionsHolder  : 1 connections initialized for 127.0.0.1/127.0.0.1:6379
+2026-11-20T19:53:29.042+08:00  INFO 21720 --- [sson-netty-1-19] o.redisson.connection.ConnectionsHolder  : 24 connections initialized for 127.0.0.1/127.0.0.1:6379
+ _ _   |_  _ _|_. ___ _ |    _ 
+| | |\/|_)(_| | |_\  |_)||_|_\ 
+     /               |         
+                        3.5.7 
+2026-11-20T19:53:31.768+08:00  INFO 21720 --- [           main] org.quartz.impl.StdSchedulerFactory      : Using default implementation for ThreadExecutor
+2026-11-20T19:53:31.789+08:00  INFO 21720 --- [           main] org.quartz.core.SchedulerSignalerImpl    : Initialized Scheduler Signaller of type: class org.quartz.core.SchedulerSignalerImpl
+2026-11-20T19:53:31.790+08:00  INFO 21720 --- [           main] org.quartz.core.QuartzScheduler          : Quartz Scheduler v.2.3.2 created.
+2026-11-20T19:53:31.795+08:00  INFO 21720 --- [           main] org.quartz.simpl.RAMJobStore             : RAMJobStore initialized.
+2026-11-20T19:53:31.797+08:00  INFO 21720 --- [           main] org.quartz.core.QuartzScheduler          : Scheduler meta-data: Quartz Scheduler (v2.3.2) 'quartzScheduler' with instanceId 'NON_CLUSTERED'
+  Scheduler class: 'org.quartz.core.QuartzScheduler' - running locally.
+  NOT STARTED.
+  Currently in standby mode.
+  Number of jobs executed: 0
+  Using thread pool 'org.quartz.simpl.SimpleThreadPool' - with 10 threads.
+  Using job-store 'org.quartz.simpl.RAMJobStore' - which does not support persistence. and is not clustered.
+
+2026-11-20T19:53:31.797+08:00  INFO 21720 --- [           main] org.quartz.impl.StdSchedulerFactory      : Quartz scheduler 'quartzScheduler' initialized from an externally provided properties instance.
+2026-11-20T19:53:31.797+08:00  INFO 21720 --- [           main] org.quartz.impl.StdSchedulerFactory      : Quartz scheduler version: 2.3.2
+2026-11-20T19:53:31.797+08:00  INFO 21720 --- [           main] org.quartz.core.QuartzScheduler          : JobFactory set to: org.springframework.scheduling.quartz.SpringBeanJobFactory@55465bfc
+2026-11-20T19:53:31.898+08:00  INFO 21720 --- [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint(s) beneath base path '/actuator'
+2026-11-20T19:53:32.459+08:00  INFO 21720 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 10030 (http) with context path ''
+2026-11-20T19:53:32.462+08:00  INFO 21720 --- [           main] o.s.s.quartz.SchedulerFactoryBean        : Starting Quartz Scheduler now
+2026-11-20T19:53:32.463+08:00  INFO 21720 --- [           main] org.quartz.core.QuartzScheduler          : Scheduler quartzScheduler_$_NON_CLUSTERED started.
+2026-11-20T19:53:32.482+08:00  INFO 21720 --- [           main] c.n.o.s.b.BenchmarkSettlementLauncher    : Started BenchmarkSettlementLauncher in 8.97 seconds (process running for 9.917)
+2026-11-20T19:53:32.557+08:00  INFO 21720 --- [           main] c.n.o.s.config.SwaggerConfiguration      : API Document: http://127.0.0.1:10030/doc.html
+2026-11-20T19:53:52.906+08:00  INFO 21720 --- [io-10030-exec-6] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-11-20T19:53:52.908+08:00  INFO 21720 --- [io-10030-exec-6] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-11-20T19:53:52.911+08:00  INFO 21720 --- [io-10030-exec-6] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms

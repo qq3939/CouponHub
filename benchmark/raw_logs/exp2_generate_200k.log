@@ -1,0 +1,72 @@
+20:02:05.170 [main] DEBUG com.alibaba.excel.context.WriteContextImpl -- Begin to Initialization 'WriteContextImpl'
+20:02:05.220 [main] DEBUG com.alibaba.excel.metadata.property.ExcelHeadProperty -- The initialization sheet/table 'ExcelHeadProperty' is complete , head kind is CLASS
+20:02:05.274 [main] DEBUG com.alibaba.excel.context.WriteContextImpl -- CurrentConfiguration is writeWorkbookHolder
+20:02:05.747 [main] DEBUG com.alibaba.excel.context.WriteContextImpl -- Initialization 'WriteContextImpl' complete
+20:02:05.839 [main] DEBUG com.alibaba.excel.metadata.property.ExcelHeadProperty -- The initialization sheet/table 'ExcelHeadProperty' is complete , head kind is CLASS
+20:02:05.841 [main] DEBUG com.alibaba.excel.context.WriteContextImpl -- CurrentConfiguration is writeSheetHolder
+20:02:05.842 [main] DEBUG com.alibaba.excel.context.WriteContextImpl -- Can not find sheet:null ,now create it
+20:02:06.185 [main] INFO com.alibaba.excel.write.metadata.holder.WriteWorkbookHolder -- create new style:com.alibaba.excel.write.metadata.style.WriteCellStyle@f99d7047,null
+20:02:06.201 [main] INFO com.alibaba.excel.util.StyleUtil -- create new font:com.alibaba.excel.write.metadata.style.WriteFont@e747bd82,null
+20:02:06.249 [main] INFO com.alibaba.excel.write.metadata.holder.WriteWorkbookHolder -- create new style:com.alibaba.excel.write.metadata.style.WriteCellStyle@c5cdd045,null
+20:02:06.250 [main] INFO com.alibaba.excel.util.StyleUtil -- create new font:com.alibaba.excel.write.metadata.style.WriteFont@96caf36,null
+20:02:06.493 [main] DEBUG com.alibaba.excel.context.WriteContextImpl -- Sheet:null,优惠券推送列表 is already existed
+20:02:06.494 [main] DEBUG com.alibaba.excel.context.WriteContextImpl -- CurrentConfiguration is writeSheetHolder
+20:02:06.603 [main] DEBUG com.alibaba.excel.context.WriteContextImpl -- Sheet:null,优惠券推送列表 is already existed
+20:02:06.603 [main] DEBUG com.alibaba.excel.context.WriteContextImpl -- CurrentConfiguration is writeSheetHolder
+20:02:06.709 [main] DEBUG com.alibaba.excel.context.WriteContextImpl -- Sheet:null,优惠券推送列表 is already existed
+20:02:06.709 [main] DEBUG com.alibaba.excel.context.WriteContextImpl -- CurrentConfiguration is writeSheetHolder
+20:02:06.773 [main] DEBUG com.alibaba.excel.context.WriteContextImpl -- Sheet:null,优惠券推送列表 is already existed
+20:02:06.774 [main] DEBUG com.alibaba.excel.context.WriteContextImpl -- CurrentConfiguration is writeSheetHolder
+20:02:06.828 [main] DEBUG com.alibaba.excel.context.WriteContextImpl -- Sheet:null,优惠券推送列表 is already existed
+20:02:06.829 [main] DEBUG com.alibaba.excel.context.WriteContextImpl -- CurrentConfiguration is writeSheetHolder
+20:02:06.875 [main] DEBUG com.alibaba.excel.context.WriteContextImpl -- Sheet:null,优惠券推送列表 is already existed
+20:02:06.875 [main] DEBUG com.alibaba.excel.context.WriteContextImpl -- CurrentConfiguration is writeSheetHolder
+20:02:06.931 [main] DEBUG com.alibaba.excel.context.WriteContextImpl -- Sheet:null,优惠券推送列表 is already existed
+20:02:06.931 [main] DEBUG com.alibaba.excel.context.WriteContextImpl -- CurrentConfiguration is writeSheetHolder
+20:02:06.992 [main] DEBUG com.alibaba.excel.context.WriteContextImpl -- Sheet:null,优惠券推送列表 is already existed
+20:02:06.992 [main] DEBUG com.alibaba.excel.context.WriteContextImpl -- CurrentConfiguration is writeSheetHolder
+20:02:07.041 [main] DEBUG com.alibaba.excel.context.WriteContextImpl -- Sheet:null,优惠券推送列表 is already existed
+20:02:07.042 [main] DEBUG com.alibaba.excel.context.WriteContextImpl -- CurrentConfiguration is writeSheetHolder
+20:02:07.100 [main] DEBUG com.alibaba.excel.context.WriteContextImpl -- Sheet:null,优惠券推送列表 is already existed
+20:02:07.101 [main] DEBUG com.alibaba.excel.context.WriteContextImpl -- CurrentConfiguration is writeSheetHolder
+20:02:07.142 [main] DEBUG com.alibaba.excel.context.WriteContextImpl -- Sheet:null,优惠券推送列表 is already existed
+20:02:07.142 [main] DEBUG com.alibaba.excel.context.WriteContextImpl -- CurrentConfiguration is writeSheetHolder
+20:02:07.214 [main] DEBUG com.alibaba.excel.context.WriteContextImpl -- Sheet:null,优惠券推送列表 is already existed
+20:02:07.214 [main] DEBUG com.alibaba.excel.context.WriteContextImpl -- CurrentConfiguration is writeSheetHolder
+20:02:07.250 [main] DEBUG com.alibaba.excel.context.WriteContextImpl -- Sheet:null,优惠券推送列表 is already existed
+20:02:07.250 [main] DEBUG com.alibaba.excel.context.WriteContextImpl -- CurrentConfiguration is writeSheetHolder
+20:02:07.286 [main] DEBUG com.alibaba.excel.context.WriteContextImpl -- Sheet:null,优惠券推送列表 is already existed
+20:02:07.286 [main] DEBUG com.alibaba.excel.context.WriteContextImpl -- CurrentConfiguration is writeSheetHolder
+20:02:07.325 [main] DEBUG com.alibaba.excel.context.WriteContextImpl -- Sheet:null,优惠券推送列表 is already existed
+20:02:07.325 [main] DEBUG com.alibaba.excel.context.WriteContextImpl -- CurrentConfiguration is writeSheetHolder
+20:02:07.372 [main] DEBUG com.alibaba.excel.context.WriteContextImpl -- Sheet:null,优惠券推送列表 is already existed
+20:02:07.372 [main] DEBUG com.alibaba.excel.context.WriteContextImpl -- CurrentConfiguration is writeSheetHolder
+20:02:07.415 [main] DEBUG com.alibaba.excel.context.WriteContextImpl -- Sheet:null,优惠券推送列表 is already existed
+20:02:07.415 [main] DEBUG com.alibaba.excel.context.WriteContextImpl -- CurrentConfiguration is writeSheetHolder
+20:02:07.454 [main] DEBUG com.alibaba.excel.context.WriteContextImpl -- Sheet:null,优惠券推送列表 is already existed
+20:02:07.454 [main] DEBUG com.alibaba.excel.context.WriteContextImpl -- CurrentConfiguration is writeSheetHolder
+20:02:07.493 [main] DEBUG com.alibaba.excel.context.WriteContextImpl -- Sheet:null,优惠券推送列表 is already existed
+20:02:07.493 [main] DEBUG com.alibaba.excel.context.WriteContextImpl -- CurrentConfiguration is writeSheetHolder
+20:02:07.571 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage -- Save core properties part
+20:02:07.571 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage -- Save content types part
+20:02:07.704 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage -- Save package relationships
+20:02:07.711 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage -- Save part 'docProps/app.xml'
+20:02:07.717 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage -- Save part 'docProps/core.xml'
+20:02:07.729 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage -- Save part 'xl/sharedStrings.xml'
+20:02:07.731 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage -- Save part 'xl/styles.xml'
+20:02:07.731 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage -- Save part 'xl/workbook.xml'
+20:02:07.734 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage -- Save part 'xl/worksheets/sheet1.xml'
+20:02:08.164 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage -- Save content types part
+20:02:08.168 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage -- Save package relationships
+20:02:08.170 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage -- Save part 'docProps/app.xml'
+20:02:08.170 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage -- Save part 'docProps/core.xml'
+20:02:08.171 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage -- Save part 'xl/sharedStrings.xml'
+20:02:08.171 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage -- Save part 'xl/styles.xml'
+20:02:08.172 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage -- Save part 'xl/workbook.xml'
+20:02:08.173 [main] DEBUG org.apache.poi.openxml4j.opc.ZipPackage -- Save part 'xl/worksheets/sheet1.xml'
+20:02:08.182 [main] DEBUG com.alibaba.excel.context.WriteContextImpl -- Finished write.
+GENERATED_FILE=<PROJECT_ROOT>\benchmark\data\coupon_task_200k.xlsx
+ROWS=200000
+SIZE_BYTES=4064223
+SIZE_MB=3.88
+ELAPSED_MS=3634

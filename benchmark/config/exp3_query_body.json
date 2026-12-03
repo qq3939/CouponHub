@@ -1,0 +1,11 @@
+{
+  "orderAmount": 300,
+  "shopNumber": "1810714735922956666",
+  "goodsList": [
+    { "goodsNumber": "GOODS_001", "goodsAmount": 120 },
+    { "goodsNumber": "GOODS_002", "goodsAmount": 80 },
+    { "goodsNumber": "GOODS_003", "goodsAmount": 60 },
+    { "goodsNumber": "GOODS_004", "goodsAmount": 40 },
+    { "goodsNumber": "GOODS_005", "goodsAmount": 100 }
+  ]
+}

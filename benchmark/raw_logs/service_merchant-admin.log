@@ -1,0 +1,142 @@
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.0.7)
+
+2026-11-20T19:52:58.327+08:00  INFO 5096 --- [           main] c.n.o.m.admin.MerchantAdminApplication   : Starting MerchantAdminApplication using Java 17.0.18 with PID 5096 (<PROJECT_ROOT>\merchant-admin\target\classes started by dev in <PROJECT_ROOT>)
+2026-11-20T19:52:58.331+08:00  INFO 5096 --- [           main] c.n.o.m.admin.MerchantAdminApplication   : No active profile set, falling back to 1 default profile: "default"
+2026-11-20T19:53:00.806+08:00  INFO 5096 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2026-11-20T19:53:00.812+08:00  INFO 5096 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-11-20T19:53:00.919+08:00  INFO 5096 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 69 ms. Found 0 Redis repository interfaces.
+2026-11-20T19:53:02.198+08:00  INFO 5096 --- [           main] trationDelegate$BeanPostProcessorChecker : Bean 'com.mzt.logapi.starter.configuration.LogRecordProxyAutoConfiguration' of type [com.mzt.logapi.starter.configuration.LogRecordProxyAutoConfiguration$$SpringCGLIB$$0] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2026-11-20T19:53:02.229+08:00  INFO 5096 --- [           main] trationDelegate$BeanPostProcessorChecker : Bean 'mzt.log.record-com.mzt.logapi.starter.configuration.LogRecordProperties' of type [com.mzt.logapi.starter.configuration.LogRecordProperties] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2026-11-20T19:53:02.251+08:00  INFO 5096 --- [           main] trationDelegate$BeanPostProcessorChecker : Bean 'logRecordPerformanceMonitor' of type [com.mzt.logapi.service.impl.DefaultLogRecordPerformanceMonitor] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2026-11-20T19:53:02.258+08:00  INFO 5096 --- [           main] trationDelegate$BeanPostProcessorChecker : Bean 'org.apache.rocketmq.spring.autoconfigure.ListenerContainerConfiguration' of type [org.apache.rocketmq.spring.autoconfigure.ListenerContainerConfiguration$$SpringCGLIB$$0] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2026-11-20T19:53:02.265+08:00  INFO 5096 --- [           main] trationDelegate$BeanPostProcessorChecker : Bean 'org.apache.rocketmq.spring.autoconfigure.MessageConverterConfiguration' of type [org.apache.rocketmq.spring.autoconfigure.MessageConverterConfiguration$$SpringCGLIB$$0] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2026-11-20T19:53:02.406+08:00  INFO 5096 --- [           main] trationDelegate$BeanPostProcessorChecker : Bean 'createRocketMQMessageConverter' of type [org.apache.rocketmq.spring.support.RocketMQMessageConverter] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2026-11-20T19:53:02.419+08:00  INFO 5096 --- [           main] trationDelegate$BeanPostProcessorChecker : Bean 'rocketmq-org.apache.rocketmq.spring.autoconfigure.RocketMQProperties' of type [org.apache.rocketmq.spring.autoconfigure.RocketMQProperties] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2026-11-20T19:53:02.427+08:00  INFO 5096 --- [           main] trationDelegate$BeanPostProcessorChecker : Bean 'rocketMQMessageListenerContainerRegistrar' of type [org.apache.rocketmq.spring.support.RocketMQMessageListenerContainerRegistrar] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2026-11-20T19:53:03.204+08:00  INFO 5096 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 10010 (http)
+2026-11-20T19:53:03.239+08:00  INFO 5096 --- [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-11-20T19:53:03.241+08:00  INFO 5096 --- [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.8]
+2026-11-20T19:53:03.564+08:00  INFO 5096 --- [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-11-20T19:53:03.570+08:00  INFO 5096 --- [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 4773 ms
+ _ _   |_  _ _|_. ___ _ |    _ 
+| | |\/|_)(_| | |_\  |_)||_|_\ 
+     /               |         
+                        3.5.7 
+2026-11-20T19:53:05.223+08:00  INFO 5096 --- [           main] org.redisson.Version                     : Redisson 3.27.2
+2026-11-20T19:53:05.532+08:00  WARN 5096 --- [           main] .r.c.SequentialDnsAddressResolverFactory : DNS TCP fallback on UDP query timeout disabled. Upgrade Netty to 4.1.105 or higher.
+2026-11-20T19:53:05.913+08:00  INFO 5096 --- [isson-netty-1-5] o.redisson.connection.ConnectionsHolder  : 1 connections initialized for 127.0.0.1/127.0.0.1:6379
+2026-11-20T19:53:06.137+08:00  INFO 5096 --- [sson-netty-1-19] o.redisson.connection.ConnectionsHolder  : 24 connections initialized for 127.0.0.1/127.0.0.1:6379
+2026-11-20T19:53:07.443+08:00  INFO 5096 --- [           main] o.a.r.s.a.RocketMQAutoConfiguration      : a producer (oneCoupon_merchant-admin-service_common-message-execute_pg) init on namesrv 127.0.0.1:9876
+2026-11-20T19:53:11.445+08:00  INFO 5096 --- [           main] a.r.s.s.DefaultRocketMQListenerContainer : running container: DefaultRocketMQListenerContainer{consumerGroup='one-coupon_merchant-admin-service_coupon-task-delay-status_cg', namespace='', nameServer='127.0.0.1:9876', topic='one-coupon_merchant-admin-service_coupon-task-delay_topic', consumeMode=CONCURRENTLY, selectorType=TAG, selectorExpression='*', messageModel=CLUSTERING', tlsEnable=false, instanceName=DEFAULT}
+2026-11-20T19:53:11.445+08:00  INFO 5096 --- [           main] ocketMQMessageListenerContainerRegistrar : Register the listener to container, listenerBeanName:couponTaskDelayExecuteStatusConsumer, containerBeanName:org.apache.rocketmq.spring.support.DefaultRocketMQListenerContainer_1
+2026-11-20T19:53:13.026+08:00  INFO 5096 --- [           main] a.r.s.s.DefaultRocketMQListenerContainer : running container: DefaultRocketMQListenerContainer{consumerGroup='one-coupon_merchant-admin-service_coupon-template-delay-status_cg', namespace='', nameServer='127.0.0.1:9876', topic='one-coupon_merchant-admin-service_coupon-template-delay_topic', consumeMode=CONCURRENTLY, selectorType=TAG, selectorExpression='*', messageModel=CLUSTERING', tlsEnable=false, instanceName=DEFAULT}
+2026-11-20T19:53:13.027+08:00  INFO 5096 --- [           main] ocketMQMessageListenerContainerRegistrar : Register the listener to container, listenerBeanName:couponTemplateDelayExecuteStatusConsumer, containerBeanName:org.apache.rocketmq.spring.support.DefaultRocketMQListenerContainer_2
+2026-11-20T19:53:14.586+08:00  INFO 5096 --- [           main] org.quartz.impl.StdSchedulerFactory      : Using default implementation for ThreadExecutor
+2026-11-20T19:53:14.606+08:00  INFO 5096 --- [           main] org.quartz.core.SchedulerSignalerImpl    : Initialized Scheduler Signaller of type: class org.quartz.core.SchedulerSignalerImpl
+2026-11-20T19:53:14.606+08:00  INFO 5096 --- [           main] org.quartz.core.QuartzScheduler          : Quartz Scheduler v.2.3.2 created.
+2026-11-20T19:53:14.607+08:00  INFO 5096 --- [           main] org.quartz.simpl.RAMJobStore             : RAMJobStore initialized.
+2026-11-20T19:53:14.609+08:00  INFO 5096 --- [           main] org.quartz.core.QuartzScheduler          : Scheduler meta-data: Quartz Scheduler (v2.3.2) 'quartzScheduler' with instanceId 'NON_CLUSTERED'
+  Scheduler class: 'org.quartz.core.QuartzScheduler' - running locally.
+  NOT STARTED.
+  Currently in standby mode.
+  Number of jobs executed: 0
+  Using thread pool 'org.quartz.simpl.SimpleThreadPool' - with 10 threads.
+  Using job-store 'org.quartz.simpl.RAMJobStore' - which does not support persistence. and is not clustered.
+
+2026-11-20T19:53:14.609+08:00  INFO 5096 --- [           main] org.quartz.impl.StdSchedulerFactory      : Quartz scheduler 'quartzScheduler' initialized from an externally provided properties instance.
+2026-11-20T19:53:14.609+08:00  INFO 5096 --- [           main] org.quartz.impl.StdSchedulerFactory      : Quartz scheduler version: 2.3.2
+2026-11-20T19:53:14.609+08:00  INFO 5096 --- [           main] org.quartz.core.QuartzScheduler          : JobFactory set to: org.springframework.scheduling.quartz.SpringBeanJobFactory@541c76fd
+2026-11-20T19:53:14.685+08:00  INFO 5096 --- [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint(s) beneath base path '/actuator'
+2026-11-20T19:53:14.901+08:00  INFO 5096 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 10010 (http) with context path ''
+2026-11-20T19:53:14.904+08:00  INFO 5096 --- [           main] o.s.s.quartz.SchedulerFactoryBean        : Starting Quartz Scheduler now
+2026-11-20T19:53:14.904+08:00  INFO 5096 --- [           main] org.quartz.core.QuartzScheduler          : Scheduler quartzScheduler_$_NON_CLUSTERED started.
+2026-11-20T19:53:14.921+08:00  INFO 5096 --- [           main] c.n.o.m.admin.MerchantAdminApplication   : Started MerchantAdminApplication in 17.3 seconds (process running for 18.45)
+2026-11-20T19:53:14.986+08:00  INFO 5096 --- [           main] c.n.o.m.a.config.SwaggerConfiguration    : API Document: http://127.0.0.1:10010/doc.html
+2026-11-20T19:53:49.648+08:00  INFO 5096 --- [io-10010-exec-5] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-11-20T19:53:49.650+08:00  INFO 5096 --- [io-10010-exec-5] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-11-20T19:53:49.653+08:00  INFO 5096 --- [io-10010-exec-5] o.s.web.servlet.DispatcherServlet        : Completed initialization in 3 ms
+2026-11-20T19:53:50.026+08:00  INFO 5096 --- [io-10010-exec-5] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-11-20T19:53:50.324+08:00  INFO 5096 --- [io-10010-exec-5] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Starting...
+2026-11-20T19:53:50.680+08:00  INFO 5096 --- [io-10010-exec-5] com.zaxxer.hikari.pool.HikariPool        : HikariPool-2 - Added connection conn0: url=jdbc:h2:mem:config user=SA
+2026-11-20T19:53:50.687+08:00  INFO 5096 --- [io-10010-exec-5] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Start completed.
+2026-11-20T19:53:51.060+08:00  INFO 5096 --- [io-10010-exec-5] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Starting...
+2026-11-20T19:53:51.238+08:00  INFO 5096 --- [io-10010-exec-5] com.zaxxer.hikari.pool.HikariPool        : HikariPool-3 - Added connection com.mysql.cj.jdbc.ConnectionImpl@7d687cdc
+2026-11-20T19:53:51.238+08:00  INFO 5096 --- [io-10010-exec-5] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Start completed.
+2026-11-20T19:53:51.238+08:00  INFO 5096 --- [io-10010-exec-5] com.zaxxer.hikari.HikariDataSource       : HikariPool-4 - Starting...
+2026-11-20T19:53:51.247+08:00  INFO 5096 --- [io-10010-exec-5] com.zaxxer.hikari.pool.HikariPool        : HikariPool-4 - Added connection com.mysql.cj.jdbc.ConnectionImpl@292955b0
+2026-11-20T19:53:51.247+08:00  INFO 5096 --- [io-10010-exec-5] com.zaxxer.hikari.HikariDataSource       : HikariPool-4 - Start completed.
+2026-11-20T19:53:52.264+08:00  INFO 5096 --- [io-10010-exec-5] com.zaxxer.hikari.pool.PoolBase          : HikariPool-1 - Driver does not support get/set network timeout for connections. (getNetworkTimeout)
+2026-11-20T19:53:52.267+08:00  INFO 5096 --- [io-10010-exec-5] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.apache.shardingsphere.driver.jdbc.core.connection.ShardingSphereConnection@5ac23184
+2026-11-20T19:53:52.275+08:00  INFO 5096 --- [io-10010-exec-5] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-11-20T19:55:05.116+08:00  INFO 5096 --- [io-10010-exec-2] CommonSendProduceTemplate                : [生产者] 优惠券模板关闭定时执行 - 发送结果：SEND_OK，消息ID：0AF032C213E86D06D69C661EF5D20000，消息Keys：2123746949387042817
+2026-11-20T19:55:05.196+08:00  WARN 5096 --- [io-10010-exec-2] ocalVariableTableParameterNameDiscoverer : Using deprecated '-debug' fallback for parameter name resolution. Compile the affected code with '-parameters' instead or avoid its introspection: com.nageoffer.onecoupon.merchant.admin.service.impl.CouponTemplateServiceImpl
+2026-11-20T19:55:05.286+08:00  INFO 5096 --- [io-10010-exec-1] CommonSendProduceTemplate                : [生产者] 优惠券模板关闭定时执行 - 发送结果：SEND_OK，消息ID：0AF032C213E86D06D69C661EF6BF0001，消息Keys：2123746951719075842
+2026-11-20T19:55:05.356+08:00  INFO 5096 --- [io-10010-exec-3] CommonSendProduceTemplate                : [生产者] 优惠券模板关闭定时执行 - 发送结果：SEND_OK，消息ID：0AF032C213E86D06D69C661EF7050002，消息Keys：2123746952016871426
+2026-11-20T19:55:05.417+08:00  INFO 5096 --- [io-10010-exec-4] CommonSendProduceTemplate                : [生产者] 优惠券模板关闭定时执行 - 发送结果：SEND_OK，消息ID：0AF032C213E86D06D69C661EF7420003，消息Keys：2123746952268529665
+2026-11-20T19:58:14.695+08:00  INFO 5096 --- [io-10010-exec-5] CommonSendProduceTemplate                : [生产者] 优惠券模板关闭定时执行 - 发送结果：SEND_OK，消息ID：0AF032C213E86D06D69C6621DAA20004，消息Keys：2123747746174779393
+2026-11-20T19:58:14.752+08:00  INFO 5096 --- [io-10010-exec-6] CommonSendProduceTemplate                : [生产者] 优惠券模板关闭定时执行 - 发送结果：SEND_OK，消息ID：0AF032C213E86D06D69C6621DADD0005，消息Keys：2123747746422243330
+2026-11-20T19:58:14.819+08:00  INFO 5096 --- [io-10010-exec-7] CommonSendProduceTemplate                : [生产者] 优惠券模板关闭定时执行 - 发送结果：SEND_OK，消息ID：0AF032C213E86D06D69C6621DB1E0006，消息Keys：2123747746673901570
+2026-11-20T19:58:14.870+08:00  INFO 5096 --- [io-10010-exec-8] CommonSendProduceTemplate                : [生产者] 优惠券模板关闭定时执行 - 发送结果：SEND_OK，消息ID：0AF032C213E86D06D69C6621DB530007，消息Keys：2123747746933948418
+2026-11-20T20:00:12.410+08:00  INFO 5096 --- [io-10010-exec-9] CommonSendProduceTemplate                : [生产者] 优惠券模板关闭定时执行 - 发送结果：SEND_OK，消息ID：0AF032C213E86D06D69C6623A6760008，消息Keys：2123748239919857665
+2026-11-20T20:00:12.452+08:00  INFO 5096 --- [o-10010-exec-10] CommonSendProduceTemplate                : [生产者] 优惠券模板关闭定时执行 - 发送结果：SEND_OK，消息ID：0AF032C213E86D06D69C6623A6A10009，消息Keys：2123748240116989954
+2026-11-20T20:02:21.617+08:00  INFO 5096 --- [io-10010-exec-2] CommonSendProduceTemplate                : [生产者] 优惠券模板关闭定时执行 - 发送结果：SEND_OK，消息ID：0AF032C213E86D06D69C66259F2F000A，消息Keys：2123748781870071809
+2026-11-20T20:02:22.058+08:00  INFO 5096 --- [io-10010-exec-1] CommonSendProduceTemplate                : [生产者] 优惠券推送执行 - 发送结果：SEND_OK，消息ID：0AF032C213E86D06D69C6625A0E1000B，消息Keys：2123748783233220609
+2026-11-20T20:04:15.781+08:00  INFO 5096 --- [io-10010-exec-3] CommonSendProduceTemplate                : [生产者] 优惠券模板关闭定时执行 - 发送结果：SEND_OK，消息ID：0AF032C213E86D06D69C66275D22000C，消息Keys：2123749260696010753
+2026-11-20T20:04:15.843+08:00  INFO 5096 --- [io-10010-exec-4] CommonSendProduceTemplate                : [生产者] 优惠券推送执行 - 发送结果：SEND_OK，消息ID：0AF032C213E86D06D69C66275D61000D，消息Keys：2123749260972834818
+2026-11-20T20:04:47.761+08:00  INFO 5096 --- [io-10010-exec-5] CommonSendProduceTemplate                : [生产者] 优惠券模板关闭定时执行 - 发送结果：SEND_OK，消息ID：0AF032C213E86D06D69C6627DA0F000E，消息Keys：2123749394834046977
+2026-11-20T20:04:47.947+08:00  INFO 5096 --- [io-10010-exec-6] CommonSendProduceTemplate                : [生产者] 优惠券模板关闭定时执行 - 发送结果：SEND_OK，消息ID：0AF032C213E86D06D69C6627DAC8000F，消息Keys：2123749395614187522
+2026-11-20T20:04:48.126+08:00  INFO 5096 --- [io-10010-exec-7] CommonSendProduceTemplate                : [生产者] 优惠券模板关闭定时执行 - 发送结果：SEND_OK，消息ID：0AF032C213E86D06D69C6627DB7B0010，消息Keys：2123749396373356546
+2026-11-20T20:04:48.314+08:00  INFO 5096 --- [io-10010-exec-8] CommonSendProduceTemplate                : [生产者] 优惠券模板关闭定时执行 - 发送结果：SEND_OK，消息ID：0AF032C213E86D06D69C6627DC390011，消息Keys：2123749397153497090
+2026-11-20T20:04:48.516+08:00  INFO 5096 --- [io-10010-exec-9] CommonSendProduceTemplate                : [生产者] 优惠券模板关闭定时执行 - 发送结果：SEND_OK，消息ID：0AF032C213E86D06D69C6627DD020012，消息Keys：2123749398025912321
+2026-11-20T20:04:48.695+08:00  INFO 5096 --- [o-10010-exec-10] CommonSendProduceTemplate                : [生产者] 优惠券模板关闭定时执行 - 发送结果：SEND_OK，消息ID：0AF032C213E86D06D69C6627DDB50013，消息Keys：2123749398768304129
+2026-11-20T20:04:48.879+08:00  INFO 5096 --- [io-10010-exec-2] CommonSendProduceTemplate                : [生产者] 优惠券模板关闭定时执行 - 发送结果：SEND_OK，消息ID：0AF032C213E86D06D69C6627DE6C0014，消息Keys：2123749399535861761
+2026-11-20T20:04:49.047+08:00  INFO 5096 --- [io-10010-exec-1] CommonSendProduceTemplate                : [生产者] 优惠券模板关闭定时执行 - 发送结果：SEND_OK，消息ID：0AF032C213E86D06D69C6627DF150015，消息Keys：2123749400248893442
+2026-11-20T20:04:49.195+08:00  INFO 5096 --- [io-10010-exec-3] CommonSendProduceTemplate                : [生产者] 优惠券模板关闭定时执行 - 发送结果：SEND_OK，消息ID：0AF032C213E86D06D69C6627DFA80016，消息Keys：2123749400865456129
+2026-11-20T20:04:49.352+08:00  INFO 5096 --- [io-10010-exec-4] CommonSendProduceTemplate                : [生产者] 优惠券模板关闭定时执行 - 发送结果：SEND_OK，消息ID：0AF032C213E86D06D69C6627E0470017，消息Keys：2123749401511378945
+2026-11-20T20:04:49.506+08:00  INFO 5096 --- [io-10010-exec-5] CommonSendProduceTemplate                : [生产者] 优惠券模板关闭定时执行 - 发送结果：SEND_OK，消息ID：0AF032C213E86D06D69C6627E0E00018，消息Keys：2123749402165690370
+2026-11-20T20:04:49.678+08:00  INFO 5096 --- [io-10010-exec-6] CommonSendProduceTemplate                : [生产者] 优惠券模板关闭定时执行 - 发送结果：SEND_OK，消息ID：0AF032C213E86D06D69C6627E18C0019，消息Keys：2123749402882916354
+2026-11-20T20:04:49.846+08:00  INFO 5096 --- [io-10010-exec-7] CommonSendProduceTemplate                : [生产者] 优惠券模板关闭定时执行 - 发送结果：SEND_OK，消息ID：0AF032C213E86D06D69C6627E234001A，消息Keys：2123749403595948033
+2026-11-20T20:04:49.996+08:00  INFO 5096 --- [io-10010-exec-8] CommonSendProduceTemplate                : [生产者] 优惠券模板关闭定时执行 - 发送结果：SEND_OK，消息ID：0AF032C213E86D06D69C6627E2C8001B，消息Keys：2123749404204122113
+2026-11-20T20:04:50.188+08:00  INFO 5096 --- [io-10010-exec-9] CommonSendProduceTemplate                : [生产者] 优惠券模板关闭定时执行 - 发送结果：SEND_OK，消息ID：0AF032C213E86D06D69C6627E38A001C，消息Keys：2123749405013622785
+2026-11-20T20:04:50.371+08:00  INFO 5096 --- [o-10010-exec-10] CommonSendProduceTemplate                : [生产者] 优惠券模板关闭定时执行 - 发送结果：SEND_OK，消息ID：0AF032C213E86D06D69C6627E440001D，消息Keys：2123749405781180418
+2026-11-20T20:04:50.608+08:00  INFO 5096 --- [io-10010-exec-2] CommonSendProduceTemplate                : [生产者] 优惠券模板关闭定时执行 - 发送结果：SEND_OK，消息ID：0AF032C213E86D06D69C6627E52D001E，消息Keys：2123749406775230465
+2026-11-20T20:04:50.802+08:00  INFO 5096 --- [io-10010-exec-1] CommonSendProduceTemplate                : [生产者] 优惠券模板关闭定时执行 - 发送结果：SEND_OK，消息ID：0AF032C213E86D06D69C6627E5ED001F，消息Keys：2123749407563759618
+2026-11-20T20:04:51.006+08:00  INFO 5096 --- [io-10010-exec-3] CommonSendProduceTemplate                : [生产者] 优惠券模板关闭定时执行 - 发送结果：SEND_OK，消息ID：0AF032C213E86D06D69C6627E6BB0020，消息Keys：2123749408436174849
+2026-11-20T20:04:51.188+08:00  INFO 5096 --- [io-10010-exec-4] CommonSendProduceTemplate                : [生产者] 优惠券模板关闭定时执行 - 发送结果：SEND_OK，消息ID：0AF032C213E86D06D69C6627E7720021，消息Keys：2123749409207926786
+2026-11-20T20:04:51.472+08:00  INFO 5096 --- [io-10010-exec-5] CommonSendProduceTemplate                : [生产者] 优惠券模板关闭定时执行 - 发送结果：SEND_OK，消息ID：0AF032C213E86D06D69C6627E88F0022，消息Keys：2123749410428469250
+2026-11-20T20:04:51.621+08:00  INFO 5096 --- [io-10010-exec-6] CommonSendProduceTemplate                : [生产者] 优惠券模板关闭定时执行 - 发送结果：SEND_OK，消息ID：0AF032C213E86D06D69C6627E9230023，消息Keys：2123749411040837634
+2026-11-20T20:04:51.815+08:00  INFO 5096 --- [io-10010-exec-7] CommonSendProduceTemplate                : [生产者] 优惠券模板关闭定时执行 - 发送结果：SEND_OK，消息ID：0AF032C213E86D06D69C6627E9E40024，消息Keys：2123749411841949697
+2026-11-20T20:04:51.996+08:00  INFO 5096 --- [io-10010-exec-8] CommonSendProduceTemplate                : [生产者] 优惠券模板关闭定时执行 - 发送结果：SEND_OK，消息ID：0AF032C213E86D06D69C6627EA9B0025，消息Keys：2123749412613701633
+2026-11-20T20:04:52.170+08:00  INFO 5096 --- [io-10010-exec-9] CommonSendProduceTemplate                : [生产者] 优惠券模板关闭定时执行 - 发送结果：SEND_OK，消息ID：0AF032C213E86D06D69C6627EB470026，消息Keys：2123749413339316226
+2026-11-20T20:04:52.353+08:00  INFO 5096 --- [o-10010-exec-10] CommonSendProduceTemplate                : [生产者] 优惠券模板关闭定时执行 - 发送结果：SEND_OK，消息ID：0AF032C213E86D06D69C6627EBFF0027，消息Keys：2123749414102679554
+2026-11-20T20:04:52.536+08:00  INFO 5096 --- [io-10010-exec-2] CommonSendProduceTemplate                : [生产者] 优惠券模板关闭定时执行 - 发送结果：SEND_OK，消息ID：0AF032C213E86D06D69C6627ECB60028，消息Keys：2123749414870237185
+2026-11-20T20:04:52.709+08:00  INFO 5096 --- [io-10010-exec-1] CommonSendProduceTemplate                : [生产者] 优惠券模板关闭定时执行 - 发送结果：SEND_OK，消息ID：0AF032C213E86D06D69C6627ED610029，消息Keys：2123749415587463169
+2026-11-20T20:04:52.868+08:00  INFO 5096 --- [io-10010-exec-3] CommonSendProduceTemplate                : [生产者] 优惠券模板关闭定时执行 - 发送结果：SEND_OK，消息ID：0AF032C213E86D06D69C6627EE02002A，消息Keys：2123749416283717633
+2026-11-20T20:04:53.021+08:00  INFO 5096 --- [io-10010-exec-4] CommonSendProduceTemplate                : [生产者] 优惠券模板关闭定时执行 - 发送结果：SEND_OK，消息ID：0AF032C213E86D06D69C6627EE9B002B，消息Keys：2123749416896086018
+2026-11-20T20:04:53.209+08:00  INFO 5096 --- [io-10010-exec-5] CommonSendProduceTemplate                : [生产者] 优惠券模板关闭定时执行 - 发送结果：SEND_OK，消息ID：0AF032C213E86D06D69C6627EF57002C，消息Keys：2123749417701392386
+2026-11-20T20:04:53.406+08:00  INFO 5096 --- [io-10010-exec-6] CommonSendProduceTemplate                : [生产者] 优惠券模板关闭定时执行 - 发送结果：SEND_OK，消息ID：0AF032C213E86D06D69C6627F005002D，消息Keys：2123749418401841154
+2026-11-20T20:04:53.686+08:00  INFO 5096 --- [io-10010-exec-7] CommonSendProduceTemplate                : [生产者] 优惠券模板关闭定时执行 - 发送结果：SEND_OK，消息ID：0AF032C213E86D06D69C6627F134002E，消息Keys：2123749419697881089
+2026-11-20T20:04:53.870+08:00  INFO 5096 --- [io-10010-exec-8] CommonSendProduceTemplate                : [生产者] 优惠券模板关闭定时执行 - 发送结果：SEND_OK，消息ID：0AF032C213E86D06D69C6627F1EC002F，消息Keys：2123749420473827329
+2026-11-20T20:04:54.038+08:00  INFO 5096 --- [io-10010-exec-9] CommonSendProduceTemplate                : [生产者] 优惠券模板关闭定时执行 - 发送结果：SEND_OK，消息ID：0AF032C213E86D06D69C6627F2950030，消息Keys：2123749421182664706
+2026-11-20T20:04:54.208+08:00  INFO 5096 --- [o-10010-exec-10] CommonSendProduceTemplate                : [生产者] 优惠券模板关闭定时执行 - 发送结果：SEND_OK，消息ID：0AF032C213E86D06D69C6627F33E0031，消息Keys：2123749421887307778
+2026-11-20T20:04:54.355+08:00  INFO 5096 --- [io-10010-exec-2] CommonSendProduceTemplate                : [生产者] 优惠券模板关闭定时执行 - 发送结果：SEND_OK，消息ID：0AF032C213E86D06D69C6627F3D10032，消息Keys：2123749422503870465
+2026-11-20T20:04:54.610+08:00  INFO 5096 --- [io-10010-exec-1] CommonSendProduceTemplate                : [生产者] 优惠券模板关闭定时执行 - 发送结果：SEND_OK，消息ID：0AF032C213E86D06D69C6627F4CA0033，消息Keys：2123749423460171778
+2026-11-20T20:04:54.756+08:00  INFO 5096 --- [io-10010-exec-3] CommonSendProduceTemplate                : [生产者] 优惠券模板关闭定时执行 - 发送结果：SEND_OK，消息ID：0AF032C213E86D06D69C6627F5620034，消息Keys：2123749424198369282
+2026-11-20T20:04:54.912+08:00  INFO 5096 --- [io-10010-exec-4] CommonSendProduceTemplate                : [生产者] 优惠券模板关闭定时执行 - 发送结果：SEND_OK，消息ID：0AF032C213E86D06D69C6627F5FE0035，消息Keys：2123749424810737665
+2026-11-20T20:04:55.072+08:00  INFO 5096 --- [io-10010-exec-5] CommonSendProduceTemplate                : [生产者] 优惠券模板关闭定时执行 - 发送结果：SEND_OK，消息ID：0AF032C213E86D06D69C6627F69E0036，消息Keys：2123749425511186434
+2026-11-20T20:04:55.243+08:00  INFO 5096 --- [io-10010-exec-6] CommonSendProduceTemplate                : [生产者] 优惠券模板关闭定时执行 - 发送结果：SEND_OK，消息ID：0AF032C213E86D06D69C6627F7470037，消息Keys：2123749426224218114
+2026-11-20T20:04:55.414+08:00  INFO 5096 --- [io-10010-exec-7] CommonSendProduceTemplate                : [生产者] 优惠券模板关闭定时执行 - 发送结果：SEND_OK，消息ID：0AF032C213E86D06D69C6627F7F30038，消息Keys：2123749426924666881
+2026-11-20T20:04:55.584+08:00  INFO 5096 --- [io-10010-exec-8] CommonSendProduceTemplate                : [生产者] 优惠券模板关闭定时执行 - 发送结果：SEND_OK，消息ID：0AF032C213E86D06D69C6627F89D0039，消息Keys：2123749427646087169
+2026-11-20T20:04:55.753+08:00  INFO 5096 --- [io-10010-exec-9] CommonSendProduceTemplate                : [生产者] 优惠券模板关闭定时执行 - 发送结果：SEND_OK，消息ID：0AF032C213E86D06D69C6627F947003A，消息Keys：2123749428371701761
+2026-11-20T20:04:55.920+08:00  INFO 5096 --- [o-10010-exec-10] CommonSendProduceTemplate                : [生产者] 优惠券模板关闭定时执行 - 发送结果：SEND_OK，消息ID：0AF032C213E86D06D69C6627F9EA003B，消息Keys：2123749429051179010
+2026-11-20T20:04:56.105+08:00  INFO 5096 --- [io-10010-exec-2] CommonSendProduceTemplate                : [生产者] 优惠券模板关闭定时执行 - 发送结果：SEND_OK，消息ID：0AF032C213E86D06D69C6627FAA7003C，消息Keys：2123749429797765122
+2026-11-20T20:04:56.323+08:00  INFO 5096 --- [io-10010-exec-1] CommonSendProduceTemplate                : [生产者] 优惠券模板关闭定时执行 - 发送结果：SEND_OK，消息ID：0AF032C213E86D06D69C6627FB80003D，消息Keys：2123749430762455041
+2026-11-20T20:04:56.485+08:00  INFO 5096 --- [io-10010-exec-3] CommonSendProduceTemplate                : [生产者] 优惠券模板关闭定时执行 - 发送结果：SEND_OK，消息ID：0AF032C213E86D06D69C6627FC23003E，消息Keys：2123749431429349378
+2026-11-20T20:04:56.682+08:00  INFO 5096 --- [io-10010-exec-4] CommonSendProduceTemplate                : [生产者] 优惠券模板关闭定时执行 - 发送结果：SEND_OK，消息ID：0AF032C213E86D06D69C6627FCE7003F，消息Keys：2123749432255627266
